@@ -270,12 +270,14 @@ img{max-width:100%}
 .pk ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
 .pk li{padding-left:18px;position:relative}
 .pk li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--red)}
-.partner{margin-top:32px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--red);padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.partners{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.partner{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--red);padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .partner b{color:var(--ink);display:block}
 .partner span{font-size:15px;color:var(--mute);max-width:70ch;display:block;margin-top:4px}
+.partner{flex-direction:column;align-items:flex-start;justify-content:space-between}
 .partner a{font-weight:600;color:var(--red);text-decoration:none;white-space:nowrap}
 .partner a:hover{text-decoration:underline}
-@media (max-width:960px){.pk{grid-template-columns:1fr}}
+@media (max-width:960px){.pk{grid-template-columns:1fr}.partners{grid-template-columns:1fr}}
 </style>
 <section class="sec alt" id="pakej"><div class="wrap">
   <div class="eyebrow">Pakej</div>
@@ -301,9 +303,15 @@ img{max-width:100%}
       <ul><li>Sistem web atau aplikasi mengikut keperluan anda</li><li>Pelan pelancaran dan pemasaran disediakan bersama</li><li>Satu rancangan, dua pasukan, jelas siapa buat apa</li></ul>
     </article>
   </div>
-  <div class="partner">
-    <div><b>Rakan strategik: QZentrix Solutions</b><span>Pembangun perisian tersuai di Puchong, Selangor. NDeX dan QZentrix bekerjasama dalam projek tertentu. Kedua-duanya beroperasi sebagai syarikat bebas dengan perkhidmatan dan produk masing-masing.</span></div>
-    <a href="https://qzentrix.com">Layari qzentrix.com →</a>
+  <div class="partners">
+    <div class="partner">
+      <div><b>Rakan strategik: QZentrix Solutions</b><span>Pembangun perisian tersuai di Puchong, Selangor. NDeX dan QZentrix bekerjasama dalam projek tertentu. Kedua-duanya beroperasi sebagai syarikat bebas dengan perkhidmatan dan produk masing-masing.</span></div>
+      <a href="https://qzentrix.com">Layari qzentrix.com →</a>
+    </div>
+    <div class="partner">
+      <div><b>Rakan teknologi: MXBLOCK</b><span>Syarikat IoT industri dan elektronik tersuai, daripada peranti dan firmware hingga papan pemuka awan. Bekerjasama dengan NDeX dalam projek perkakasan dan IoT tertentu.</span></div>
+      <a href="https://www.mxblock.my">Layari mxblock.my →</a>
+    </div>
   </div>
 </div></section>
 

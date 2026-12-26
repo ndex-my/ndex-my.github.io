@@ -16,8 +16,9 @@
 - Online advertising and market research
 - E-commerce of digital and tech products
 
-## Partner
+## Partners
 - [QZentrix Solutions](https://qzentrix.com): custom software developer in Puchong, Selangor. NDeX and QZentrix work together on selected projects and operate as independent companies.
+- [MXBLOCK](https://www.mxblock.my): technology partner for industrial IoT and custom electronics, from devices and firmware to cloud dashboards. Works with NDeX on selected hardware and IoT projects.
 
 ## Pages
 - [Home (English)](https://ndex.com.my/)
