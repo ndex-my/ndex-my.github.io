@@ -1,0 +1,24 @@
+# NDeX Digital Resources
+
+> NDeX Digital Resources is a Malaysian company that builds software, mobile apps and SaaS products, and offers IT consulting and digital marketing services. Founded by Haizad Annuar. Website: https://ndex.com.my/ (English) and https://ndex.com.my/ms/ (Bahasa Melayu). Contact: info@ndex.com.my
+
+## Products
+- [Buko](https://buko.my): shop-management app for small businesses.
+- [vzit](https://vzit.my): visitor management system.
+- [Vila](https://vila.my): luxury villa and hotel booking system (check-in and booking) for families, events and corporate stays in Malaysia.
+- [ingt](https://ingt.my): reminder platform for personal, family, work and company matters, such as road tax, insurance and renewals, meetings and tasks.
+
+## Services
+- Mobile app and software development
+- SaaS systems
+- IT consulting
+- Digital media platforms and digital marketing
+- Online advertising and market research
+- E-commerce of digital and tech products
+
+## Partner
+- [QZentrix Solutions](https://qzentrix.com): custom software developer in Puchong, Selangor. NDeX and QZentrix work together on selected projects and operate as independent companies.
+
+## Pages
+- [Home (English)](https://ndex.com.my/)
+- [Laman utama (Bahasa Melayu)](https://ndex.com.my/ms/)
