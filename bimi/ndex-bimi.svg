@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.2" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>NDeX</title>
+<rect x="0" y="0" width="100" height="100" fill="#ffffff"/>
+<g transform="translate(50,50) scale(1.27) translate(-40.3,-71.77)">
+<path fill="#000000" d="m 16.641678,50.216447 v 43.1108 h 9.9715 v -32.0441 l 32.1056,32.0441 h 5.2294 v -8.128 l -10.0944,-10.4163 v 0 0 l -24.1388,-24.5643 z"/>
+<path fill="#d40000" d="m 53.854178,50.217247 v 24.5655 0 l 10.095,10.417 v -34.9825 z"/>
+</g>
+</svg>
